@@ -1,0 +1,2 @@
+this is another content of asyncfile 
+ i am willing to learn node js
